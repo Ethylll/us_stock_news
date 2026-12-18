@@ -1,0 +1,15 @@
+{
+  "data/intermediate/eligible_links.parquet": "ef555192ebc150eebc9298a63cf2ddab01f00c511cfa84f7a5e0d0df1111fb53",
+  "data/intermediate/near_duplicate_matches.csv": "c27a8a8a1fedbd55c0679df35ac2c30a30661a40c49bd492360fc2c06fd12834",
+  "data/processed/news_sample.parquet": "f882175052c0c337fb1df898cdca10dab03a6ee9533383ff779a0495a0824177",
+  "data/processed/sample_stock_links.parquet": "43138f55bddae577d87c63938460d8e533781b3d1b396d09dc1f137bab05fcc9",
+  "outputs/annual_counts.csv": "39dc255c2bb5d2038b2872990bd3bcd30e6a2ebdbe2a88c8341970447a63ad6d",
+  "outputs/descriptive_statistics.csv": "8c2e58a7d56ac332c47ebef8ad87988cddf911db9eab08300c5c56f726892621",
+  "outputs/figures/01_event_year.png": "2a105b350cf085317a12f1a1b2dc73b91094c01c42e9fc5ed66cb775bcb3a7c0",
+  "outputs/figures/02_stock_concentration.png": "32ed5d638275152533df1446d8fa46bfd9b632c8ec8d6c4962d6ddba27aefcd9",
+  "outputs/figures/03_body_length.png": "a6e4f4fa23b1d0594f5b9e1c9d28cf62d6c0376867e87e4a1c8734d9f67ee6e8",
+  "outputs/filter_counts.csv": "f9e447a0bd7132ff6e31a954fab7acd07a0ee155dcdbef1c9b1524601287ea2f",
+  "outputs/quarter_quotas.csv": "2ca85f68dbdb86da2d7901213d30a12b014b7509cae9233ac7e45ff5c88805de",
+  "outputs/stock_counts.csv": "0c849be9b7233a2b330b3e603b68da6a90306cca75984021005caaebe2fb8bed",
+  "outputs/summary.json": "3d87e9d61defecf83606d33c1542277e4956428af6c9eddd50491c40bb91dd8f"
+}

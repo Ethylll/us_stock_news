@@ -1,0 +1,10 @@
+stage,rows,unique_bodies,story_groups,decrease_rows
+raw,105540,78947,,0
+required_text_stock_and_dates,105540,78947,,0
+minimum_body_length,90739,65914,,14801
+finite_positive_primary_prices,90739,65914,,0
+earliest_anchor_in_story_group,90687,65914,65913,52
+unique_story_stock_day_link,90659,65913,65913,28
+study_period_from_2018,56817,39015,39015,33842
+five_session_boundary_gaps,56457,38749,38749,360
+frozen_sample,2400,2400,2400,54057
