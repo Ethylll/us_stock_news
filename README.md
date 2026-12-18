@@ -15,6 +15,8 @@
 | [`outputs/`](outputs/) | 筛选损耗、季度配额、样本前后统计、图表和构建校验清单 |
 | [`research_log.md`](research_log.md) | 课程研究问题、决策依据、核验结果及后续实验记录 |
 
+三人开发入口见[协作指南](docs/collaboration_guide.md)、[任务进度](docs/task_tracker.md)和[项目级 Agent 指令](AGENTS.md)。新克隆可先用 `--verify-only` 校验 Git 中的冻结样本。需要重建或读取原始锚点日历时，再按协作指南下载原始数据并核对哈希。
+
 ## 研究阶段
 
 冻结样本已经通过质量检查。[后续研究与实验方案](docs/research_plan.md)待审核，推荐用锚点价格变动回归检验稀疏叙事因子的样本外增量。方案包含特征可用时点、同维 PCA 对照、时间验证、消融以及课程交付清单。[研究日志](research_log.md)记录本轮只读核查与关键取舍。
