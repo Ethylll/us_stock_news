@@ -11,9 +11,13 @@
 | [`data/processed/sample_stock_links.parquet`](data/processed/sample_stock_links.parquet) | 入样文章的同锚点合格股票关联及其价格窗口，供多股票口径复核 |
 | [`data/intermediate/`](data/intermediate/) | 合格候选关联索引、近重复判定记录 |
 | [`scripts/`](scripts/) | 原始探索、样本构建和描述统计程序 |
-| [`docs/`](docs/) | [数据说明](docs/data_dictionary.md)、[正式抽样前的方案比较](docs/数据探索与抽样方案.md) |
+| [`docs/`](docs/) | [数据说明](docs/data_dictionary.md)、[正式抽样前的方案比较](docs/数据探索与抽样方案.md)、[后续研究与实验方案](docs/research_plan.md) |
 | [`outputs/`](outputs/) | 筛选损耗、季度配额、样本前后统计、图表和构建校验清单 |
 | [`research_log.md`](research_log.md) | 课程研究问题、决策依据、核验结果及后续实验记录 |
+
+## 研究阶段
+
+冻结样本已经通过质量检查。[后续研究与实验方案](docs/research_plan.md)待审核，推荐用锚点价格变动回归检验稀疏叙事因子的样本外增量。方案包含特征可用时点、同维 PCA 对照、时间验证、消融以及课程交付清单。[研究日志](research_log.md)记录本轮只读核查与关键取舍。
 
 ## 复现与运行展示
 
