@@ -1,6 +1,6 @@
 # 小组任务进度
 
-这是三个成员共用的任务清单。认领时填写 GitHub 用户名。A 为仓库维护者，B 和 C 待两位组员认领。[分工和验收细则](collaboration_guide.md#分工与验收)
+这是三个成员共用的任务清单。认领时填写 GitHub 用户名。A 为仓库维护者，B 和 C 待两位组员认领。[三人分工](collaboration_guide.md#三个人怎么分工)
 
 | 角色 | 成员 |
 |---|---|
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | D0 | 数据清洗、冻结与复现核验 | A | — | 已完成 | `d720ffe`，[数据字典](data_dictionary.md) | — |
 | D1 | 研究计划与只读可行性检查 | A | D0 | 已完成 | `87fb5f0`，[研究方案](research_plan.md) | 第 9 节的审批见 A1 |
-| A1 | 确认口径、成员身份、公共接口和发布权限 | A | D1 | 待确认 | [待确认取舍](research_plan.md#9-审核决定) | 三人确认；所有者核查正文公开权限 |
+| A1 | 确认口径、成员身份和公共接口 | A | D1 | 待确认 | [待确认取舍](research_plan.md#9-审核决定) | 仓库已设为私有；待组员认领并确认方案 |
 | A2 | 日期边界、共同配置、金融特征与 EDA | A | A1 | 未开始 | 计划 `config/research.json`、`splits.csv`、锚点日期索引 | 核对上游 Parquet 哈希；交付接口给 B/C |
 | B1 | 共同文本范围、TF-IDF、编码器与等维 PCA | B | A1，A2 的接口 | 未开始 | 计划 `scripts/research_features.py` | 核验历史权重、CPU 环境、依赖与截断率 |
 | B2 | 稀疏字典、稳定性与因子释义 | B | B1 | 未开始 | 计划 `dictionary_search.csv`、`factor_catalog.csv` | 提供冻结字典及验证结果给 C/A |
