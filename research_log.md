@@ -57,3 +57,18 @@
 - A 负责研究口径、金融输入和最终集成，B 负责文本表征及叙事因子，C 负责监督预测和验证消融。共同接口先于并行实现，最终测试由 A 按三人确认的冻结配置运行。[分工与接手指南](docs/collaboration_guide.md) · [任务进度](docs/task_tracker.md)
 - 已用已有环境从干净 Git 快照校验 13 项冻结产物，拟合、验证、测试数量为 1,500/300/600。原始文件哈希与上游一致，完整锚点日历从原始文件获取。实验依赖和跨机器复现将分别在实施时验证。
 - 仓库已设为私有。组员接受邀请后，用 GitHub Desktop 克隆和提交。若之后要公开或对外分享含新闻正文的产物，再核对发布权限。
+
+## A3 冻结测试与复现（2026-12-27）
+
+600 个测试 ID 与 A2 提交 `b364e82` 的划分、日历逐条相符。C 的两份逐篇预测均只含验证集。使用 B 已冻结的主文本、标题和词频变换，以及 C 的冻结权重，输出 35 个模型与窗口组合。主结果 M 减 B1 为 −0.041 bp，10 日区块的 95% 区间为 [−1.010, 0.855] bp，增量证据不明确。按年份分组和剔除绝对收益超过 20% 的样本均复用原预测。
+
+从 `e72f2d1` 的完整交接包取 B/C 输入，以组内目录 `outputs/research/local/A3-work` 为运行副本。样本 SHA-256 为 `f882175052c0c337fb1df898cdca10dab03a6ee9533383ff779a0495a0824177`，C 配置为 `9f81653610b7c449a5a9b446547bcd0088926b4c6193a982a7e3d406ab6e06dd`。核验 B 的 17 项产物、MiniLM revision `7ee129e36ef975f203e09fd4de0bcb0345352a20` 的 8 项文件及 C 权重。Windows CPU，Python 3.14.2，torch 2.10.0+cpu、transformers 4.57.6、scikit-learn 1.8.0、NumPy 2.4.1、SciPy 1.17.0、pandas 3.0.0、PyArrow 26.0.1。按年在原日历汇总逐日误差差之和与篇数，空日保留；移动区块重抽 2,000 次，种子 20261218，报告百分位区间。
+
+组内复现命令（项目根目录，PowerShell）：
+
+```powershell
+$env:PYTHONPATH=(Resolve-Path .venv/Lib/site-packages).Path
+.venv-research\Scripts\python.exe outputs/research/local/A3-work/score.py outputs/research/local/A3-work outputs/research/local/minilm outputs/research/local/A3
+```
+
+在独立输入副本 `A3-repro` 用同一只读权重快照从文本重新推理，写入该副本的 `results/`。预测 Parquet 和三张汇总 CSV 的 SHA-256 均逐文件一致。汇总表在 `outputs/research/`，逐篇记录仅保存在 `outputs/research/local/A3/predictions.parquet`。待 B/C 非作者复核。
